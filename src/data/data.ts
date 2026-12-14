@@ -1,0 +1,183 @@
+// Semua teks, harga, jadwal, dan kontak ada di sini.
+// Nilai `null` = belum diisi; komponen menampilkan teks cadangan.
+
+export const contact = {
+  whatsappNumber: '628112764232', // format internasional, tanpa +, 0, atau spasi
+  whatsappMessage:
+    "Assalamu'alaikum Admin Yayasan Smart Cendekia. Saya tertarik mendaftarkan putra/putri saya di program Holiday Class (English / Content Creator / Robotic). Boleh minta info detail jadwal dan biayanya?",
+  formUrl: null, // link Google Form biasa (tombol tab baru)
+  formEmbedUrl: null, // link embed Google Form (iframe), berakhiran ?embedded=true
+  address: 'Karanganom RT.02 RW.07, Karanganom, Karanganom, Klaten',
+  phone: null,
+  email: null,
+  socials: [
+    { label: 'Instagram', url: 'https://www.instagram.com/smartcendikiakita?gwpx=MWJ4eHNwcTcwd2d4ZQ==' },
+  ],
+}
+
+export const navLinks = [
+  { label: 'Program Kelas', target: 'program' },
+  { label: 'Keunggulan', target: 'keunggulan' },
+  { label: 'Jadwal & Biaya', target: 'jadwal' },
+  { label: 'FAQ', target: 'faq' },
+]
+
+export const hero = {
+  badge: 'Program Liburan Sekolah Seru & Edukatif',
+  headline:
+    'Liburan Sekolah Jangan Cuma Main Gadget! Ubah Waktu Luang Anak Jadi Skill Masa Depan.',
+  subheadline: {
+    before: 'Bergabunglah di ',
+    highlight: 'Holiday Class Yayasan Smart Cendekia',
+    after:
+      '. Belajar Bahasa Inggris aktif, jadi Kreator Konten positif, hingga merakit Robot sederhana dalam suasana menyenangkan bersama mentor berpengalaman.',
+  },
+  primaryCta: 'Daftar Sekarang (Kuota Terbatas!)',
+  secondaryCta: 'Konsultasi via WhatsApp',
+  microcopy: [
+    'Terbuka untuk jenjang SD & SMP',
+    'Alat Praktik Disediakan',
+  ],
+}
+
+export const problem = {
+  title: 'Mengisi Liburan Anak dengan Kegiatan Bermakna',
+  description:
+    'Libur panjang sering kali membuat anak menghabiskan waktu berjam-jam menatap layar HP tanpa arah. Di Holiday Class Smart Cendekia, kami mengajak ananda mengalihkan hobi bermain teknologi menjadi keterampilan nyata yang melatih kreativitas, logika, dan rasa percaya diri.',
+}
+
+export const classes = [
+  {
+    id: 'english',
+    title: 'English Fun & Speaking',
+    badge: 'Jenjang SD & SMP',
+    tagline: 'Berani Bicara Bahasa Inggris Tanpa Takut Salah!',
+    description:
+      'Lupakan hafalan rumus yang membosankan. Di kelas ini, anak diajak mempraktikkan percakapan sehari-hari lewat roleplay, storytelling, dan permainan interaktif yang seru.',
+    points: [
+      'Daily Conversation & kepercayaan diri berbicara',
+      'Kosakata praktis lewat permainan kelompok',
+    ],
+    icon: 'languages',
+    accent: 'emerald',
+  },
+  {
+    id: 'creator',
+    title: 'Junior Content Creator',
+    badge: 'Jenjang SD & SMP',
+    tagline: 'Ubah Hobi Nonton Video Jadi Karya Positif & Kreatif!',
+    description:
+      'Membekali anak keterampilan membuat konten edukatif yang aman dan bermanfaat. Mulai dari menyusun ide, teknik merekam dengan HP, hingga editing sederhana.',
+    points: [
+      'Public speaking & tampil percaya diri di depan kamera',
+      'Dasar mobile videography & editing video pendek',
+      'Etika berinternet & literasi digital yang aman',
+    ],
+    icon: 'video',
+    accent: 'amber',
+  },
+  {
+    id: 'robotic',
+    title: 'Robotic & Coding Basic',
+    badge: 'Jenjang SD & SMP',
+    tagline: 'Asah Logika & Kreativitas dengan Merakit Robot Sendiri!',
+    description:
+      'Mengenalkan dunia teknologi masa depan sejak dini. Anak akan belajar cara kerja sensor dan merakit robot sederhana secara langsung.',
+    points: [
+      'Pengenalan komponen elektronik & sensor dasar',
+      'Tantangan merakit & menguji coba robot tim',
+    ],
+    icon: 'bot',
+    accent: 'teal',
+  },
+]
+
+export const features = {
+  title: 'Kenapa Memilih Holiday Class Smart Cendekia?',
+  items: [
+    {
+      title: '100% Praktik & Seru',
+      description:
+        'Metode belajar learning by doing yang dirancang khusus agar anak tidak merasa seperti sedang sekolah formal.',
+      icon: 'sparkles',
+    },
+    {
+      title: 'Mentor Ramah & Kompeten',
+      description:
+        'Dibimbing langsung oleh pengajar pilihan Yayasan Smart Cendekia yang sabar dan berpengalaman mendampingi anak.',
+      icon: 'users',
+    },
+    {
+      title: 'Fasilitas & Alat Lengkap',
+      description:
+        'Semua kit robotik dan modul belajar sudah disediakan di kelas. Peserta tinggal membawa semangat belajar.',
+      icon: 'wrench',
+    },
+    {
+      title: 'Lingkungan Aman & Islami',
+      description:
+        'Suasana belajar yang kondusif, nyaman, dan menanamkan nilai-nilai adab serta kerja sama tim.',
+      icon: 'shield',
+    },
+  ],
+}
+
+export const schedule = {
+  title: 'Jadwal Pelaksanaan & Investasi Belajar',
+  period: '29-30 Desember 2026', 
+  time: '08.00 - 14.00 WIB',
+  location: 'Taman Pintar, Yogyakarta',
+  packages: [
+    {
+      id: 'regular',
+      name: 'Reguler (1 Kelas)',
+      price: 'Rp 150.000',
+      note: 'Pendaftaran kelas robotic dibuka hingga 20 Desember 2026',
+      highlight: false,
+    },
+    {
+      id: 'bundle',
+      name: 'Bundling Multi Kelas',
+      price: null,
+      note: null, // contoh: 'Berlaku hingga 15 Desember 2026'
+      highlight: true,
+    },
+  ],
+  includesTitle: 'Sudah termasuk',
+  includes: [
+    'Modul robot sederhana (untuk kelas robotic)',
+  ],
+}
+
+export const registration = {
+  title: 'Amankan Kursi Ananda Sekarang!',
+  quota: null, // contoh: '15 siswa'
+  subtitle:
+    'Karena setiap kelas dibatasi maksimal {quota} agar pendampingan maksimal, pendaftaran akan ditutup sewaktu-waktu jika kuota penuh.',
+  instruction:
+    'Silakan isi formulir pendaftaran di bawah ini. Tim admin kami akan segera menghubungi Ayah/Bunda melalui WhatsApp untuk konfirmasi jadwal dan pembayaran.',
+  newTabLabel: 'Buka Formulir di Halaman Baru',
+}
+
+export const faqs = [
+  {
+    question: 'Apakah anak saya harus memiliki dasar kemampuan sebelumnya?',
+    answer:
+      'Tidak perlu! Semua kelas dirancang dari tingkat dasar (beginner friendly) sehingga cocok untuk anak yang baru pertama kali mencoba.',
+  },
+  {
+    question: 'Apakah untuk kelas Robotic dan Content Creator harus membawa alat sendiri?',
+    answer:
+      'Untuk kelas Robotic, seluruh perangkat kit sudah disediakan oleh yayasan. Khusus kelas Content Creator, peserta disarankan membawa smartphone pribadi untuk praktik merekam dan mengedit video.',
+  },
+  {
+    question: 'Bolehkah anak mengikuti lebih dari satu kelas?',
+    answer:
+      'Sangat boleh, selama jadwal sesi kelas yang dipilih tidak bentrok. Tersedia potongan harga khusus untuk pendaftaran lebih dari satu kelas.',
+  },
+  {
+    question: 'Bagaimana alur konfirmasi setelah mengisi Google Form?',
+    answer:
+      'Setelah formulir terkirim, admin Yayasan Smart Cendekia akan mengirimkan pesan konfirmasi beserta rincian pembayaran ke nomor WhatsApp yang didaftarkan maksimal 1x24 jam.',
+  },
+]
