@@ -7,11 +7,11 @@ export const contact = {
     "Assalamu'alaikum Admin Yayasan Smart Cendekia. Saya tertarik mendaftarkan putra/putri saya di program Holiday Class (English / Content Creator / Robotic). Boleh minta info detail jadwal dan biayanya?",
   formUrl: null, // link Google Form biasa (tombol tab baru)
   formEmbedUrl: null, // link embed Google Form (iframe), berakhiran ?embedded=true
-  address: 'Karanganom RT.02 RW.07, Karanganom, Karanganom, Klaten',
+  address: 'Karanganom, Karanganom, Klaten',
   phone: null,
   email: null,
   socials: [
-    { label: 'Instagram', url: 'https://www.instagram.com/smartcendikiakita?gwpx=MWJ4eHNwcTcwd2d4ZQ==' },
+    // { label: 'Instagram', url: 'https://www.instagram.com/smartcendikiakita?gwpx=MWJ4eHNwcTcwd2d4ZQ==' },
   ],
 }
 
@@ -28,7 +28,7 @@ export const hero = {
     'Liburan Sekolah Jangan Cuma Main Gadget! Ubah Waktu Luang Anak Jadi Skill Masa Depan.',
   subheadline: {
     before: 'Bergabunglah di ',
-    highlight: 'Holiday Class Yayasan Smart Cendekia',
+    highlight: 'Holiday Class Bimbel Hore',
     after:
       '. Belajar Bahasa Inggris aktif, jadi Kreator Konten positif, hingga merakit Robot sederhana dalam suasana menyenangkan bersama mentor berpengalaman.',
   },
@@ -43,7 +43,7 @@ export const hero = {
 export const problem = {
   title: 'Mengisi Liburan Anak dengan Kegiatan Bermakna',
   description:
-    'Libur panjang sering kali membuat anak menghabiskan waktu berjam-jam menatap layar HP tanpa arah. Di Holiday Class Smart Cendekia, kami mengajak ananda mengalihkan hobi bermain teknologi menjadi keterampilan nyata yang melatih kreativitas, logika, dan rasa percaya diri.',
+    'Libur panjang sering kali membuat anak menghabiskan waktu berjam-jam menatap layar HP tanpa arah. Di Holiday Class Bimbel Hore, kami mengajak ananda mengalihkan hobi bermain teknologi menjadi keterampilan nyata yang melatih kreativitas, logika, dan rasa percaya diri.',
 }
 
 export const classes = [
@@ -93,7 +93,7 @@ export const classes = [
 ]
 
 export const features = {
-  title: 'Kenapa Memilih Holiday Class Smart Cendekia?',
+  title: 'Kenapa Memilih Holiday Class Bimbel Hore?',
   items: [
     {
       title: '100% Praktik & Seru',

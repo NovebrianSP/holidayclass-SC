@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import { GraduationCap, Menu, X } from 'lucide-vue-next'
+import { Menu, X } from 'lucide-vue-next'
 import { Button } from '@/components/ui/button'
 import { navLinks } from '@/data/data'
 
@@ -11,10 +11,14 @@ const close = () => (open.value = false)
 <template>
   <header class="sticky top-0 z-40 border-b border-emerald-900/10 bg-white/90 backdrop-blur">
     <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4" aria-label="Navigasi utama">
-      <a href="#beranda" class="flex items-center gap-2 font-bold text-emerald-800" @click="close">
-        <!-- Ganti dengan <img src="/images/logo.webp"> bila logo sudah ada -->
-        <GraduationCap class="h-6 w-6" aria-hidden="true" />
-        <span>Smart Cendekia</span>
+      <a href="#beranda" class="flex items-center" aria-label="HORE, kembali ke beranda" @click="close">
+        <img
+          src="/images/logo-hore.webp"
+          alt="HORE: Happy, Outstanding, Ready to Explore"
+          width="360"
+          height="324"
+          class="h-12 w-auto"
+        />
       </a>
 
       <ul class="hidden items-center gap-6 md:flex">
