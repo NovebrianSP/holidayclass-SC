@@ -135,7 +135,7 @@ export const schedule = {
       id: 'regular',
       name: 'Reguler (1 Kelas)',
       price: 'Rp 150.000',
-      note: 'Pendaftaran kelas robotic dibuka hingga 20 Desember 2026',
+      note: 'Pendaftaran kelas dibuka hingga 20 Desember 2026',
       highlight: false,
     },
     {
@@ -184,3 +184,15 @@ export const faqs = [
       'Setelah formulir terkirim, admin Yayasan Smart Cendekia akan mengirimkan pesan konfirmasi beserta rincian pembayaran ke nomor WhatsApp yang didaftarkan maksimal 1x24 jam.',
   },
 ]
+
+export const gallery = {
+  title: 'Galeri Kegiatan',
+  items: [
+    // photo: '/images/gallery/nama-file.webp' (null = tampil kartu warna sementara)
+    { id: 'g1', caption: 'Percakapan Bahasa Inggris', photo: '/images/classes/convo.jpeg', icon: 'languages', accent: 'emerald' },
+    // { id: 'g2', caption: 'Praktik merekam video dengan HP', photo: null, icon: 'video', accent: 'amber' },
+    { id: 'g3', caption: 'Merakit robot bersama tim', photo: '/images/classes/robo-craft.jpeg', icon: 'bot', accent: 'teal' },
+    // { id: 'g4', caption: 'Presentasi proyek mini', photo: null, icon: 'sparkles', accent: 'emerald' },
+    { id: 'g5', caption: 'Suasana belajar yang menyenangkan', photo: '/images/classes/fun.jpeg', icon: 'users', accent: 'teal' },
+  ],
+}
