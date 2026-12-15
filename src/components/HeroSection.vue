@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button'
 import { hero, classes, contact } from '@/data/data'
 import { iconMap } from '@/lib/icons'
 import { buildWhatsAppLink } from '@/lib/whatsapp'
+import LazyImage from '@/components/LazyImage.vue'
 
 const tileStyles = {
   emerald: 'bg-emerald-700 text-white',
@@ -25,7 +26,7 @@ const registerHref = contact.formUrl ?? '#daftar'
         </h1>
         <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-700 sm:text-lg">
           {{ hero.subheadline.before }}<strong class="font-semibold text-emerald-900">{{ hero.subheadline.highlight
-            }}</strong>{{ hero.subheadline.after }}
+          }}</strong>{{ hero.subheadline.after }}
         </p>
 
         <div class="mt-6 flex flex-col gap-3 sm:flex-row">
@@ -56,9 +57,8 @@ const registerHref = contact.formUrl ?? '#daftar'
         ]">
           <!-- Foto + lapisan gelap agar teks terbaca -->
           <template v-if="c.photo">
-            <img :src="c.photo" alt="" :width="i === 0 ? 900 : 560" :height="i === 0 ? 394 : 560"
-              :loading="i === 0 ? 'eager' : 'lazy'" :fetchpriority="i === 0 ? 'high' : undefined"
-              class="absolute inset-0 -z-10 h-full w-full object-cover" />
+            <LazyImage :src="c.photo" :width="i === 0 ? 900 : 560" :height="i === 0 ? 394 : 560" :eager="i === 0"
+              class="-z-10" />
             <div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
           </template>
 
