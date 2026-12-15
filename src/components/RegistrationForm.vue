@@ -31,7 +31,7 @@ const subtitle = computed(() =>
         </Button>
       </div>
 
-      <Card class="mt-6 overflow-hidden">
+      <!-- <Card class="mt-6 overflow-hidden">
         <CardContent class="relative p-0">
           <template v-if="contact.formEmbedUrl">
             <div v-if="!loaded" class="absolute inset-0 animate-pulse space-y-4 bg-slate-50 p-6" aria-hidden="true">
@@ -53,7 +53,6 @@ const subtitle = computed(() =>
           </template>
 
           <div v-else class="p-8 text-center text-slate-600">
-            <p>Formulir pendaftaran akan segera tersedia.</p>
             <Button as-child class="mt-4 bg-emerald-700 hover:bg-emerald-800">
               <a :href="buildWhatsAppLink()" target="_blank" rel="noopener" data-track="cta-form-whatsapp">
                 Daftar lewat WhatsApp
@@ -61,7 +60,7 @@ const subtitle = computed(() =>
             </Button>
           </div>
         </CardContent>
-      </Card>
+      </Card> -->
     </div>
   </section>
 </template>

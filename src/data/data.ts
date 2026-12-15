@@ -5,7 +5,7 @@ export const contact = {
   whatsappNumber: '628112764232', // format internasional, tanpa +, 0, atau spasi
   whatsappMessage:
     "Assalamu'alaikum Admin Yayasan Smart Cendekia. Saya tertarik mendaftarkan putra/putri saya di program Holiday Class (English / Content Creator / Robotic). Boleh minta info detail jadwal dan biayanya?",
-  formUrl: null, // link Google Form biasa (tombol tab baru)
+  formUrl: 'https://forms.gle/AdUReEe68La1vZS67', // link Google Form biasa (tombol tab baru)
   formEmbedUrl: null, // link embed Google Form (iframe), berakhiran ?embedded=true
   address: 'Karanganom, Karanganom, Klaten',
   phone: null,
@@ -60,6 +60,7 @@ export const classes = [
     ],
     icon: 'languages',
     accent: 'emerald',
+    photo: '/images/classes/english.webp'
   },
   {
     id: 'creator',
@@ -75,10 +76,11 @@ export const classes = [
     ],
     icon: 'video',
     accent: 'amber',
+    photo: '/images/classes/content.webp'
   },
   {
     id: 'robotic',
-    title: 'Robotic & Coding Basic',
+    title: 'Robotic',
     badge: 'Jenjang SD & SMP',
     tagline: 'Asah Logika & Kreativitas dengan Merakit Robot Sendiri!',
     description:
@@ -89,6 +91,7 @@ export const classes = [
     ],
     icon: 'bot',
     accent: 'teal',
+    photo: '/images/classes/robotic.jpeg'
   },
 ]
 

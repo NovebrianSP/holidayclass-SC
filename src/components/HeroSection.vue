@@ -24,7 +24,8 @@ const registerHref = contact.formUrl ?? '#daftar'
           {{ hero.headline }}
         </h1>
         <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-700 sm:text-lg">
-          {{ hero.subheadline.before }}<strong class="font-semibold text-emerald-900">{{ hero.subheadline.highlight }}</strong>{{ hero.subheadline.after }}
+          {{ hero.subheadline.before }}<strong class="font-semibold text-emerald-900">{{ hero.subheadline.highlight
+            }}</strong>{{ hero.subheadline.after }}
         </p>
 
         <div class="mt-6 flex flex-col gap-3 sm:flex-row">
@@ -48,15 +49,19 @@ const registerHref = contact.formUrl ?? '#daftar'
 
       <!-- Kolase sementara dari data kelas. Ganti dengan foto .webp bila sudah ada. -->
       <div class="grid grid-cols-2 gap-3" aria-hidden="true">
-        <div
-          v-for="(c, i) in classes"
-          :key="c.id"
-          :class="[
-            'flex flex-col justify-between rounded-3xl p-5 shadow-sm',
-            tileStyles[c.accent],
-            i === 0 ? 'col-span-2 aspect-[16/7]' : 'aspect-square',
-          ]"
-        >
+        <div v-for="(c, i) in classes" :key="c.id" :class="[
+          'relative isolate flex flex-col justify-between overflow-hidden rounded-3xl p-5 shadow-sm',
+          c.photo ? 'bg-slate-200 text-white' : tileStyles[c.accent],
+          i === 0 ? 'col-span-2 aspect-[16/7]' : 'aspect-square',
+        ]">
+          <!-- Foto + lapisan gelap agar teks terbaca -->
+          <template v-if="c.photo">
+            <img :src="c.photo" alt="" :width="i === 0 ? 900 : 560" :height="i === 0 ? 394 : 560"
+              :loading="i === 0 ? 'eager' : 'lazy'" :fetchpriority="i === 0 ? 'high' : undefined"
+              class="absolute inset-0 -z-10 h-full w-full object-cover" />
+            <div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+          </template>
+
           <component :is="iconMap[c.icon]" class="h-9 w-9" />
           <p class="text-lg font-bold leading-snug">{{ c.title }}</p>
         </div>
