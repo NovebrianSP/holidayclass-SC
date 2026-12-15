@@ -16,7 +16,7 @@ const subtitle = computed(() =>
 <template>
   <section id="daftar" class="scroll-mt-20 bg-white py-14 md:py-20">
     <div class="mx-auto max-w-3xl px-4">
-      <div class="text-center">
+      <div v-reveal class="text-center">
         <h2 class="text-2xl font-bold text-emerald-950 sm:text-3xl">{{ registration.title }}</h2>
         <p class="mt-3 text-slate-700">{{ subtitle }}</p>
         <p class="mt-2 text-slate-600">{{ registration.instruction }}</p>
@@ -31,7 +31,7 @@ const subtitle = computed(() =>
         </Button>
       </div>
 
-      <!-- <Card class="mt-6 overflow-hidden">
+      <!-- <Card v-reveal="100" class="mt-6 overflow-hidden">
         <CardContent class="relative p-0">
           <template v-if="contact.formEmbedUrl">
             <div v-if="!loaded" class="absolute inset-0 animate-pulse space-y-4 bg-slate-50 p-6" aria-hidden="true">
@@ -53,6 +53,7 @@ const subtitle = computed(() =>
           </template>
 
           <div v-else class="p-8 text-center text-slate-600">
+            <p>Formulir pendaftaran akan segera tersedia.</p>
             <Button as-child class="mt-4 bg-emerald-700 hover:bg-emerald-800">
               <a :href="buildWhatsAppLink()" target="_blank" rel="noopener" data-track="cta-form-whatsapp">
                 Daftar lewat WhatsApp

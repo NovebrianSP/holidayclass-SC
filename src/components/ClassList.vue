@@ -17,10 +17,11 @@ const accents = {
 <template>
   <section id="program" class="scroll-mt-20 bg-emerald-50 py-14 md:py-20">
     <div class="mx-auto max-w-6xl px-4">
-      <h2 class="text-center text-2xl font-bold text-emerald-950 sm:text-3xl">Pilihan Program Kelas</h2>
+      <h2 v-reveal class="text-center text-2xl font-bold text-emerald-950 sm:text-3xl">Pilihan Program Kelas</h2>
 
       <div class="mt-10 grid gap-6 md:grid-cols-3">
-        <Card v-for="c in classes" :key="c.id" class="flex flex-col">
+        <div v-for="(c, i) in classes" :key="c.id" v-reveal="i * 100" class="flex">
+          <Card class="flex w-full flex-col transition duration-300 motion-safe:hover:-translate-y-1 hover:shadow-lg">
           <CardHeader>
             <div :class="['flex h-12 w-12 items-center justify-center rounded-2xl', accents[c.accent].icon]">
               <component :is="iconMap[c.icon]" class="h-6 w-6" aria-hidden="true" />
@@ -42,6 +43,7 @@ const accents = {
             </Button>
           </CardContent>
         </Card>
+        </div>
       </div>
     </div>
   </section>

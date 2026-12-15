@@ -14,10 +14,10 @@ const info = [
 <template>
   <section id="jadwal" class="scroll-mt-20 bg-emerald-50 py-14 md:py-20">
     <div class="mx-auto max-w-6xl px-4">
-      <h2 class="text-center text-2xl font-bold text-emerald-950 sm:text-3xl">{{ schedule.title }}</h2>
+      <h2 v-reveal class="text-center text-2xl font-bold text-emerald-950 sm:text-3xl">{{ schedule.title }}</h2>
 
       <div class="mt-10 grid gap-6 lg:grid-cols-2">
-        <Card>
+        <Card v-reveal>
           <CardHeader><CardTitle class="text-lg">Jadwal & lokasi</CardTitle></CardHeader>
           <CardContent>
             <dl class="space-y-4">
@@ -41,10 +41,12 @@ const info = [
         </Card>
 
         <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+          <div v-for="(pkg, i) in schedule.packages" :key="pkg.id" v-reveal="(i + 1) * 100">
           <Card
-            v-for="pkg in schedule.packages"
-            :key="pkg.id"
-            :class="pkg.highlight ? 'border-2 border-amber-400 bg-amber-50' : ''"
+            :class="[
+              'h-full transition duration-300 motion-safe:hover:-translate-y-1 hover:shadow-lg',
+              pkg.highlight ? 'border-2 border-amber-400 bg-amber-50' : '',
+            ]"
           >
             <CardContent class="pt-6">
               <Badge v-if="pkg.highlight" class="mb-2 bg-amber-300 text-amber-950 hover:bg-amber-300">Paling hemat</Badge>
@@ -53,6 +55,7 @@ const info = [
               <p v-if="pkg.note" class="mt-1 text-sm text-slate-600">{{ pkg.note }}</p>
             </CardContent>
           </Card>
+          </div>
         </div>
       </div>
     </div>
