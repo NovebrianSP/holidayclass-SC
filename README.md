@@ -1,53 +1,106 @@
-🎓 Holiday Class — Yayasan Smart Cendekia
+# Holiday Class Bimbel Hore
 
-A fast, responsive, static promotional landing page built for Yayasan Smart Cendekia to showcase and promote their school holiday programs: English Fun & Speaking, Junior Content Creator, and Robotic & Coding Basic.
-Designed with a mobile-first approach to convert social media ad traffic into student registrations via embedded Google Forms and direct WhatsApp inquiries—without requiring a backend database.
+Landing page promosi **Holiday Class Bimbel Hore** yang dirancang untuk membantu orang tua mengenal program kelas liburan, jadwal, harga, dan cara pendaftaran.
 
-✨ Key Features
+Website ini menampilkan tiga program:
 
-• Program Showcase: Detailed breakdown of the three holiday classes (target age groups, learning objectives, and key highlights).
-• Schedule & Pricing Transparency: Clear overview of class dates, session hours, foundation location, and regular vs. bundling pricing packages.
-• Seamless Registration: Embedded responsive Google Form with a skeleton loader and a direct "Open in New Tab" fallback button for mobile users.
-• Direct Admin Consultation: Floating WhatsApp button with pre-filled inquiry messages for parents.
-• Interactive FAQ: Accordion-based frequently asked questions to address common parent inquiries.
-• Zero-Database Architecture: All content, links, and schedules are centralized in a local configuration file (src/data/) for effortless updates.
+- **English Fun & Speaking** - kelas percakapan bahasa Inggris untuk SD dan SMP.
+- **Junior Content Creator** - dasar mobile videography, editing, public speaking, dan literasi digital.
+- **Robotic & Coding Basic** - pengenalan komponen elektronik, sensor, dan perakitan robot dasar.
 
-🛠️ Tech Stack
+## Fitur
 
-• Framework: Vue 3 (Composition API)
-• Build Tool: Vite
-• Styling: Tailwind CSS v4
-• UI Components: shadcn-vue
-• Icons: Lucide Vue Next
+- Tampilan responsif untuk desktop dan perangkat mobile.
+- Informasi program, jadwal, lokasi, dan paket biaya.
+- Navigasi ke setiap bagian halaman.
+- FAQ dalam bentuk accordion.
+- Formulir pendaftaran melalui Google Form.
+- Tombol WhatsApp untuk konsultasi langsung dengan admin.
+- Seluruh konten utama disimpan dalam satu berkas data agar mudah diperbarui.
 
-🚀 Getting Started
+## Teknologi
 
+- [Vue 3](https://vuejs.org/)
+- [Vite](https://vite.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Reka UI](https://reka-ui.com/)
+- [Lucide Vue Next](https://lucide.dev/)
 
-Prerequisites
+## Menjalankan di Lokal
 
-• Node.js (v18 or higher recommended)
-• npm or pnpm
+### Prasyarat
 
-Installation
+- Node.js 18 atau yang lebih baru
+- npm
 
-1. Clone the repositorybash
-git clone https://github.com/username/sc-class.git
-cd sc-class
-Use code with caution.
-2. Install dependenciesbash
+### Instalasi
+
+```bash
+git clone https://github.com/NovebrianSP/holidayclass-SC.git
+cd holidayclass-SC
 npm install
-Use code with caution.
-3. Run the development serverbash
+```
+
+### Development
+
+```bash
 npm run dev
-Use code with caution.
-4. Build for productionbash
+```
+
+Buka alamat yang ditampilkan oleh Vite di terminal, biasanya `http://localhost:5173`.
+
+### Build Production
+
+```bash
 npm run build
-Use code with caution.
+```
 
-⚙️ Configuration
+Hasil build tersedia di folder `dist/`.
 
-To update class schedules, pricing, WhatsApp contact numbers, or Google Form URLs, edit the centralized data file inside src/data/.
+### Preview Build
 
-📄 License
+```bash
+npm run preview
+```
 
-Developed for Yayasan Smart Cendekia. All rights reserved.
+## Konfigurasi Konten
+
+Konten utama, termasuk teks, program, jadwal, harga, FAQ, nomor WhatsApp, alamat, dan tautan formulir, dikelola melalui:
+
+```text
+src/data/data.ts
+```
+
+Atur informasi berikut pada objek yang tersedia:
+
+- `contact` - nomor WhatsApp, pesan WhatsApp, URL Google Form, alamat, dan kontak lain.
+- `navLinks` - tautan navigasi halaman.
+- `hero` - judul, deskripsi, dan tombol utama.
+- `classes` - daftar program kelas.
+- `schedule` - periode, waktu, lokasi, dan paket harga.
+- `registration` - teks pendaftaran.
+- `faqs` - daftar pertanyaan dan jawaban.
+
+Untuk mengaktifkan Google Form, isi `formUrl` dan `formEmbedUrl` pada objek `contact`:
+
+- `formUrl`: tautan Google Form biasa.
+- `formEmbedUrl`: tautan Google Form embed dengan parameter `?embedded=true`.
+
+Nilai `null` pada data tertentu akan ditangani dengan teks atau tampilan cadangan oleh komponen.
+
+## Struktur Folder
+
+```text
+src/
+├── components/     # Komponen section dan komponen UI
+├── data/           # Konten dan konfigurasi halaman
+├── lib/            # Utility, ikon, dan WhatsApp helper
+├── App.vue         # Susunan section halaman
+├── main.ts         # Entry point aplikasi
+└── style.css       # Konfigurasi dan style global
+```
+
+## Lisensi
+
+Hak cipta dan penggunaan proyek ini berada pada Bimbel Hore.

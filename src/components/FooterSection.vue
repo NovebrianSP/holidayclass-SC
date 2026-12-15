@@ -45,7 +45,7 @@ const year = new Date().getFullYear()
       </ul>
     </div>
     <p class="mx-auto mt-8 max-w-6xl px-4 text-xs text-emerald-300">
-      © {{ year }} Yayasan Smart Cendekia. Seluruh hak cipta dilindungi.
+      © {{ year }} Bimbel Hore. Seluruh hak cipta dilindungi.
     </p>
   </footer>
 </template>
