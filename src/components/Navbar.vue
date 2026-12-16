@@ -30,9 +30,9 @@ const close = () => (open.value = false)
       </ul>
 
       <div class="flex items-center gap-2">
-        <Button as-child class="hidden bg-emerald-700 hover:bg-emerald-800 sm:inline-flex">
+        <!-- <Button as-child class="hidden bg-emerald-700 hover:bg-emerald-800 sm:inline-flex">
           <a href="#daftar" data-track="cta-navbar-register">Daftar Sekarang</a>
-        </Button>
+        </Button> -->
         <button
           class="rounded-md p-2 text-slate-700 hover:bg-slate-100 md:hidden"
           :aria-expanded="open"

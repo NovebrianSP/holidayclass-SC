@@ -2,9 +2,9 @@
 // Nilai `null` = belum diisi; komponen menampilkan teks cadangan.
 
 export const contact = {
-  whatsappNumber: '628112764232', // format internasional, tanpa +, 0, atau spasi
+  whatsappNumber: '6285729365158', // format internasional, tanpa +, 0, atau spasi
   whatsappMessage:
-    "Assalamu'alaikum Admin Yayasan Smart Cendekia. Saya tertarik mendaftarkan putra/putri saya di program Holiday Class (English / Content Creator / Robotic). Boleh minta info detail jadwal dan biayanya?",
+    "Assalamu'alaikum Admin Bimbel Hore. Saya tertarik mendaftarkan putra/putri saya di program Holiday Class (English / Content Creator / Robotic). Boleh minta info detail jadwal dan biayanya?",
   formUrl: 'https://forms.gle/AdUReEe68La1vZS67', // link Google Form biasa (tombol tab baru)
   formEmbedUrl: null, // link embed Google Form (iframe), berakhiran ?embedded=true
   address: 'Karanganom, Karanganom, Klaten',
@@ -87,7 +87,7 @@ export const classes = [
       'Mengenalkan dunia teknologi masa depan sejak dini. Anak akan belajar cara kerja sensor dan merakit robot sederhana secara langsung.',
     points: [
       'Pengenalan komponen elektronik & sensor dasar',
-      'Tantangan merakit & menguji coba robot tim',
+      'Tantangan merakit & menguji coba robot',
     ],
     icon: 'bot',
     accent: 'teal',
@@ -127,28 +127,21 @@ export const features = {
 
 export const schedule = {
   title: 'Jadwal Pelaksanaan & Investasi Belajar',
-  period: '29-30 Desember 2026', 
-  time: '08.00 - 14.00 WIB',
+  period: '29-30 Desember 2026', // contoh: '22 – 27 Desember 2026'
+  time: '08.00 – 14.30 WIB',
   location: 'Taman Pintar, Yogyakarta',
   packages: [
-    {
-      id: 'regular',
-      name: 'Reguler (1 Kelas)',
-      price: 'Rp 150.000',
-      note: 'Pendaftaran kelas dibuka hingga 20 Desember 2026',
-      highlight: false,
-    },
-    {
-      id: 'bundle',
-      name: 'Bundling Multi Kelas',
-      price: null,
-      note: null, // contoh: 'Berlaku hingga 15 Desember 2026'
-      highlight: true,
-    },
+    // price: null = belum diisi (tampil "Segera diumumkan")
+    { id: 'single', name: 'Reguler', detail: '1 kelas pilihan', price: 'Rp 150.000', note: 'Pendaftaran kelas dibuka hinga 20 Desember 2026', highlight: false },
+    { id: 'creator-robot', name: 'Content Creator + Robotic', detail: 'Bundling 2 kelas', price: 'Rp 270.000', note: 'Pendaftaran kelas dibuka hinga 20 Desember 2026', highlight: false },
+    { id: 'creator-english', name: 'Content Creator + English', detail: 'Bundling 2 kelas', price: 'Rp 260.000', note: 'Pendaftaran kelas dibuka hinga 20 Desember 2026', highlight: false },
+    { id: 'robot-english', name: 'Robotic + English', detail: 'Bundling 2 kelas', price: 'Rp 270.000', note: 'Pendaftaran kelas dibuka hinga 20 Desember 2026', highlight: false },
+    { id: 'all', name: 'Paket 3 Kelas', detail: 'Semua kelas', price: 'Rp 400.000', note: 'Pendaftaran kelas dibuka hinga 20 Desember 2026', highlight: true },
   ],
   includesTitle: 'Sudah termasuk',
   includes: [
-    'Modul robot sederhana (untuk kelas robotic)',
+    'Modul cetak',
+    'Penggunaan alat praktik selama kelas',
   ],
 }
 

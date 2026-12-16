@@ -16,8 +16,9 @@ const info = [
     <div class="mx-auto max-w-6xl px-4">
       <h2 v-reveal class="text-center text-2xl font-bold text-emerald-950 sm:text-3xl">{{ schedule.title }}</h2>
 
-      <div class="mt-10 grid gap-6 lg:grid-cols-2">
-        <Card v-reveal>
+      <div class="mt-10 grid items-start gap-6 lg:grid-cols-2">
+        <!-- Kartu kiri menempel saat digulir, jadi tidak ada ruang kosong di bawahnya -->
+        <Card v-reveal class="gap-5 lg:sticky lg:top-24">
           <CardHeader><CardTitle class="text-lg">Jadwal & lokasi</CardTitle></CardHeader>
           <CardContent>
             <dl class="space-y-4">
@@ -40,22 +41,38 @@ const info = [
           </CardContent>
         </Card>
 
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-          <div v-for="(pkg, i) in schedule.packages" :key="pkg.id" v-reveal="(i + 1) * 100">
-          <Card
-            :class="[
-              'h-full transition duration-300 motion-safe:hover:-translate-y-1 hover:shadow-lg',
-              pkg.highlight ? 'border-2 border-amber-400 bg-amber-50' : '',
-            ]"
-          >
-            <CardContent class="pt-6">
-              <Badge v-if="pkg.highlight" class="mb-2 bg-amber-300 text-amber-950 hover:bg-amber-300">Paling hemat</Badge>
-              <p class="font-semibold text-slate-900">{{ pkg.name }}</p>
-              <p class="mt-1 text-3xl font-extrabold text-emerald-800">{{ pkg.price ?? 'Segera diumumkan' }}</p>
-              <p v-if="pkg.note" class="mt-1 text-sm text-slate-600">{{ pkg.note }}</p>
-            </CardContent>
-          </Card>
-          </div>
+        <div>
+          <h3 v-reveal class="mb-3 text-lg font-semibold text-emerald-950">Pilihan paket & biaya</h3>
+          <ul class="space-y-2.5">
+            <template v-for="(pkg, i) in schedule.packages" :key="pkg.id">
+              <!-- Penanda grup: paket pertama = reguler, sisanya bundling -->
+              <li v-if="i === 1" v-reveal class="pt-2 text-sm font-semibold text-emerald-900">
+                Paket bundling (ikut lebih dari satu kelas)
+              </li>
+              <li v-reveal="i * 80">
+                <Card
+                  :class="[
+                    'gap-0 py-0 transition duration-300 motion-safe:hover:-translate-y-0.5 hover:shadow-md',
+                    pkg.highlight ? 'border-2 border-amber-400 bg-amber-50' : '',
+                  ]"
+                >
+                  <CardContent class="flex items-center justify-between gap-4 px-5 py-3.5">
+                    <div class="min-w-0">
+                      <Badge v-if="pkg.highlight" class="mb-1 bg-amber-300 text-amber-950 hover:bg-amber-300">
+                        Paling lengkap
+                      </Badge>
+                      <p class="font-semibold leading-snug text-slate-900">{{ pkg.name }}</p>
+                      <p class="text-sm text-slate-600">{{ pkg.detail }}</p>
+                      <p v-if="pkg.note" class="mt-0.5 text-sm text-slate-600">{{ pkg.note }}</p>
+                    </div>
+                    <p class="shrink-0 text-right text-lg font-extrabold tabular-nums text-emerald-800 sm:text-xl">
+                      {{ pkg.price ?? 'Segera diumumkan' }}
+                    </p>
+                  </CardContent>
+                </Card>
+              </li>
+            </template>
+          </ul>
         </div>
       </div>
     </div>
